@@ -25,27 +25,32 @@
     </header>
 
     <main>
-      <section class="panel hero-copy reveal reveal-2" style="margin-bottom: 20px;">
+      <section class="panel hero-copy contact-hero reveal reveal-2" style="margin-bottom: 20px;">
         <span class="badge">Start a Conversation</span>
-        <h1>Tell us how your teams work today. We will shape software around it.</h1>
-        <p class="lede">Share your current workflow, friction points, and goals. We will respond with a practical direction aligned to your operating reality.</p>
+        <h1>Tell us your workflow. We will tailor the software.</h1>
+        <p class="lede">Share your current process and friction points. We will reply with a practical, low-training implementation path.</p>
       </section>
 
       <section class="contact-grid">
         <aside class="stack">
           <article class="mini reveal reveal-2">
-            <h3>Office</h3>
-            <p>Vijay Nagar, Balaghat Road<br />Gondia, Maharashtra, India</p>
+            <h3>Office Address</h3>
+            <p>Office #102, Palas,<br /> Vijay Nagar, Balaghat Road, Gondia<br />Maharashtra, India - 441614</p>
+            <p class="mini-note">Visits by prior appointment to ensure dedicated discussion time.</p>
           </article>
 
           <article class="mini reveal reveal-3">
             <h3>Direct Contact</h3>
-            <p><a href="tel:+919545826292">+91 95458 26292</a><br /><a href="mailto:contact@trisorabay.com">contact@trisorabay.com</a></p>
+            <p><span class="mini-label">Phone:</span> <a href="tel:+919545826292">+91 95458 26292</a></p>
+            <p><span class="mini-label">Email:</span> <a href="mailto:contact@trisorabay.com">contact@trisorabay.com</a></p>
+            <p class="mini-note">WhatsApp and call support available during business hours.</p>
           </article>
 
           <article class="mini reveal reveal-4">
             <h3>Business Hours</h3>
-            <p>Monday to Saturday: 9:00 AM - 6:00 PM<br />Sunday: Closed</p>
+            <p><span class="mini-label">Monday to Saturday:</span> 9:00 AM - 6:00 PM</p>
+            <p><span class="mini-label">Sunday:</span> Closed</p>
+            <p class="mini-note">Most enquiries receive a response within one business day.</p>
           </article>
         </aside>
 
@@ -65,6 +70,9 @@
 
             <label for="email">Email</label>
             <input id="email" type="email" name="email" placeholder="you@company.com" required />
+
+            <label for="phone">Phone / WhatsApp</label>
+            <input id="phone" type="tel" name="phone" placeholder="+91 95458 26292" pattern="[0-9+\\-()\\s]{8,20}" required />
 
             <label for="message">Current Workflow Challenge</label>
             <textarea id="message" name="message" placeholder="Describe your team workflow and the biggest operational bottlenecks..." required></textarea>

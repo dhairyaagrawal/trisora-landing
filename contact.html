@@ -3,66 +3,82 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact - Trisora Tech Bay</title>
+  <title>Contact | Trisora Tech Bay</title>
+  <meta name="description" content="Contact Trisora Tech Bay to discuss adaptive AI software systems for MSMEs in India." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header>
-    <img id="logo" src="logo.png" alt="Trisora Tech Bay Logo" />
-    <div>
-      <h2>Trisora Tech Bay</h2>
-      <p>Tech that moves the way you do</p>
-    </div>
-  </header>
+  <div class="shell">
+    <header class="site-header reveal reveal-1">
+      <a class="brand" href="index.html" aria-label="Trisora Tech Bay Home">
+        <img src="logo.png" alt="Trisora Tech Bay logo" />
+        <div class="brand-lines">
+          <strong class="brand-name">Trisora Tech Bay</strong>
+          <span class="brand-tag">Adaptive AI Infrastructure</span>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </header>
 
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+    <main>
+      <section class="panel hero-copy reveal reveal-2" style="margin-bottom: 20px;">
+        <span class="badge">Start a Conversation</span>
+        <h1>Tell us how your teams work today. We will shape software around it.</h1>
+        <p class="lede">Share your current workflow, friction points, and goals. We will respond with a practical direction aligned to your operating reality.</p>
+      </section>
 
-  <div class="container">
-    <h2 class="section-title">Contact Us</h2>
+      <section class="contact-grid">
+        <aside class="stack">
+          <article class="mini reveal reveal-2">
+            <h3>Office</h3>
+            <p>Vijay Nagar, Balaghat Road<br />Gondia, Maharashtra, India</p>
+          </article>
 
-    <p>We’d love to hear from you. Whether you’re curious about our work, have a project in mind, or just want to connect — we’re ready to listen and help.</p>
+          <article class="mini reveal reveal-3">
+            <h3>Direct Contact</h3>
+            <p><a href="tel:+919545826292">+91 95458 26292</a><br /><a href="mailto:contact@trisorabay.com">contact@trisorabay.com</a></p>
+          </article>
 
-    <section class="contact-info">
-      <h3>Our Office</h3>
-      <p><strong>Address:</strong><br />
-        Vijay Nagar,<br />
-        Balaghat Road,<br />
-        Gondia, Maharashtra, India</p>
+          <article class="mini reveal reveal-4">
+            <h3>Business Hours</h3>
+            <p>Monday to Saturday: 9:00 AM - 6:00 PM<br />Sunday: Closed</p>
+          </article>
+        </aside>
 
-      <h3>Call or Write</h3>
-      <p><strong>Phone:</strong> <a href="tel:+919545826292">+91 95458 26292</a><br />
-      <strong>Email:</strong> <a href="mailto:contact@trisorabay.com">contact@trisorabay.com</a></p>
-    </section>
+        <article class="panel hero-copy reveal reveal-3">
+          <h2 style="margin-bottom: 10px;">Project Brief</h2>
+          <p class="lede" style="margin-bottom: 16px;">Give us enough context to understand where software needs to adapt instead of forcing your workforce to relearn everything.</p>
 
-    <section>
-      <h3>Business Hours</h3>
-      <p>Monday – Saturday: 9 AM to 6 PM<br />
-      Sunday: Closed</p>
-    </section>
+          <form action="https://formsubmit.co/e817b1d8999cf1b0f2fa02bb38f13313" method="POST">
+            <input type="hidden" name="_next" value="https://www.trisorabay.com/thank-you.html" />
+            <input type="hidden" name="_subject" value="New Trisora Contact Submission" />
+            <input type="hidden" name="_url" value="https://www.trisorabay.com/contact.html" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="true" />
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" />
+            <label for="name">Name</label>
+            <input id="name" type="text" name="name" placeholder="Your name" required />
 
-    <section>
-      <h3>Let’s Build Something Together</h3>
-      <p>If you’re looking to make your business smarter, more intuitive, and tech-enabled — let’s talk. We tailor our solutions to fit your people, your process, and your pace.</p>
-    </section>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="you@company.com" required />
 
-    <section>
-      <h3>Send Us a Message</h3>
-      <form action="https://formsubmit.co/e817b1d8999cf1b0f2fa02bb38f13313" method="POST">
-        <input type="hidden" name="_next" value="http://www.trisorabay.com/thank-you.html" />
-        <input type="text" name="name" placeholder="Your Name" required />
-        <input type="email" name="email" placeholder="Your Email" required />
-        <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
-        <button type="submit">Send Message</button>
-      </form>
-    </section>
+            <label for="message">Current Workflow Challenge</label>
+            <textarea id="message" name="message" placeholder="Describe your team workflow and the biggest operational bottlenecks..." required></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Trisora Tech Bay. All rights reserved.</p>
+      <p>Response window: typically within 1 business day.</p>
+    </footer>
   </div>
-
-  <footer>
-    <p>&copy; 2025 Trisora Tech Bay. All rights reserved.</p>
-  </footer>
 </body>
 </html>

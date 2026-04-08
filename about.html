@@ -3,44 +3,86 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us - Trisora Tech Bay</title>
+  <title>About | Trisora Tech Bay</title>
+  <meta name="description" content="How Trisora Tech Bay builds adaptive AI products for Indian MSMEs by modeling real workplace behavior and constraints." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header>
-    <img id="logo" src="logo.png" alt="Trisora Tech Bay Logo" />
-    <div>
-      <h2>Trisora Tech Bay</h2>
-      <p>Tech that moves the way you do</p>
-    </div>
-  </header>
+  <div class="shell">
+    <header class="site-header reveal reveal-1">
+      <a class="brand" href="index.html" aria-label="Trisora Tech Bay Home">
+        <img src="logo.png" alt="Trisora Tech Bay logo" />
+        <div class="brand-lines">
+          <strong class="brand-name">Trisora Tech Bay</strong>
+          <span class="brand-tag">Adaptive AI Infrastructure</span>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
 
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+    <main>
+      <section class="panel hero-copy reveal reveal-2" style="margin-bottom: 22px;">
+        <span class="badge">How We Build</span>
+        <h1>We engineer for human systems first, software systems second.</h1>
+        <p class="lede">Every operation already has intelligence inside it: team shortcuts, trust networks, timing patterns, and local language behavior. Our job is to capture that intelligence and encode it into software so adoption feels natural, not forced.</p>
+      </section>
 
-  <div class="container">
-    <h2 class="section-title">About Us</h2>
-    <section>
-      <h3>What We Build</h3>
-      <p>We specialize in creating custom software and IoT solutions that work for everyone — from local shop owners and small restaurants to large enterprises. Our approach is horizontal, meaning we don’t lock ourselves into one industry. Our tech can work anywhere, for anyone.</p>
-    </section>
-    
-    <section>
-      <h3>How We Work</h3>
-      <p>We work closely with field experts to deeply understand business pain points and develop software around the actual workflows of workers and teams. We believe tech should empower — not overwhelm.</p>
-    </section>
-    
-    <section>
-      <h3>Our Mission</h3>
-      <p>Starting from India, our mission is to make digital transformation accessible to every corner of the country, and beyond.</p>
-    </section>
+      <section class="section-head reveal reveal-2">
+        <h2>Method</h2>
+        <p>Our process is built for fast-moving businesses where shutting operations down for training is not realistic.</p>
+      </section>
+
+      <section class="cards" aria-label="Trisora Build Process">
+        <article class="card reveal reveal-2">
+          <p class="step">Step 1</p>
+          <h3>Field Discovery</h3>
+          <p>We interview operators and observe actual workspaces to identify friction that management dashboards usually overlook.</p>
+        </article>
+
+        <article class="card reveal reveal-3">
+          <p class="step">Step 2</p>
+          <h3>Workflow Blueprint</h3>
+          <p>We map formal and informal task flows, then design interfaces that preserve speed and reduce context switching.</p>
+        </article>
+
+        <article class="card reveal reveal-4">
+          <p class="step">Step 3</p>
+          <h3>Adaptive Rollout</h3>
+          <p>We launch with feedback loops and tune behavior based on real usage signals, not assumptions from static requirement docs.</p>
+        </article>
+      </section>
+
+      <section class="split" aria-label="Company Positioning">
+        <article class="note reveal reveal-2">
+          <h3>Who We Serve</h3>
+          <p>MSMEs, operationally dense teams, and growth-stage businesses that need modern tooling without breaking daily output.</p>
+        </article>
+
+        <article class="note reveal reveal-3">
+          <h3>What We Believe</h3>
+          <p>Digital transformation is not just software deployment. It is behavioral design at workplace scale.</p>
+          <ul>
+            <li>Respect the workforce's existing strengths.</li>
+            <li>Design for multilingual, mixed-skill teams.</li>
+            <li>Keep automation practical and explainable.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="ribbon reveal reveal-3">
+        <p><b>From India outward:</b> build globally competitive systems grounded in local execution realities.</p>
+        <span>Trisora Tech Bay</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Trisora Tech Bay. All rights reserved.</p>
+      <p><a href="contact.html">Talk to our team</a></p>
+    </footer>
   </div>
-
-  <footer>
-    <p>&copy; 2025 Trisora Tech Bay. All rights reserved.</p>
-  </footer>
 </body>
 </html>

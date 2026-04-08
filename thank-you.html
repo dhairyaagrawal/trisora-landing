@@ -3,80 +3,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thank You - Trisora Tech Bay</title>
+  <title>Thank You | Trisora Tech Bay</title>
+  <meta name="description" content="Thanks for contacting Trisora Tech Bay. We have received your message." />
   <link rel="stylesheet" href="styles.css" />
-  <style>
-    .fade-in {
-      opacity: 0;
-      transform: translateY(20px);
-      animation: fadeInUp 1s ease-out forwards;
-    }
-
-    @keyframes fadeInUp {
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .social-links {
-      display: flex;
-      justify-content: center;
-      gap: 1.5rem;
-      margin-top: 2rem;
-    }
-
-    .social-links a {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      text-decoration: none;
-      color: var(--accent);
-      font-weight: 500;
-      font-size: 1rem;
-    }
-
-    .social-links img {
-      height: 20px;
-      width: 20px;
-    }
-  </style>
 </head>
 <body>
-  <header>
-    <img id="logo" src="logo.png" alt="Trisora Tech Bay Logo" />
-    <div>
-      <h2>Trisora Tech Bay</h2>
-      <p>Tech that moves the way you do</p>
-    </div>
-  </header>
+  <div class="shell">
+    <header class="site-header reveal reveal-1">
+      <a class="brand" href="index.html" aria-label="Trisora Tech Bay Home">
+        <img src="logo.png" alt="Trisora Tech Bay logo" />
+        <div class="brand-lines">
+          <strong class="brand-name">Trisora Tech Bay</strong>
+          <span class="brand-tag">Adaptive AI Infrastructure</span>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
 
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+    <main class="thank-wrap">
+      <section class="panel thank-card reveal reveal-2">
+        <span class="badge">Message Received</span>
+        <h1>Thank you. We will get back shortly.</h1>
+        <p class="lede" style="margin-inline: auto;">Your brief has been submitted successfully. Our team will review your context and respond with next steps.</p>
 
-  <div class="container hero fade-in">
-    <h1>Thank You!</h1>
-    <p>We've received your message and will get back to you as soon as possible.</p>
-    <p>Meanwhile, feel free to explore our site or follow us on social media.</p>
-    <div class="social-links">
-      <a href="#" target="_blank">
-        <img src="instagram-icon.svg" alt="Instagram" /> Instagram
-      </a>
-      <a href="#" target="_blank">
-        <img src="x-icon.svg" alt="X (Twitter)" /> X
-      </a>
-      <a href="#" target="_blank">
-        <img src="linkedin-icon.svg" alt="LinkedIn" /> LinkedIn
-      </a>
-    </div>
-    <p style="margin-top: 2rem;"><a href="index.html" style="color: var(--accent); font-weight: bold; text-decoration: underline;">Return to Home</a></p>
+        <div class="social-row" aria-label="Social Media">
+          <a class="social-chip" href="#" target="_blank" rel="noopener noreferrer">
+            <img src="instagram-icon.svg" alt="Instagram" />
+            Instagram
+          </a>
+          <a class="social-chip" href="#" target="_blank" rel="noopener noreferrer">
+            <img src="x-icon.svg" alt="X" />
+            X
+          </a>
+          <a class="social-chip" href="#" target="_blank" rel="noopener noreferrer">
+            <img src="linkedin-icon.svg" alt="LinkedIn" />
+            LinkedIn
+          </a>
+        </div>
+
+        <div class="cta-row" style="justify-content: center; margin-top: 24px;">
+          <a class="btn btn-primary" href="index.html">Return to Home</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Trisora Tech Bay. All rights reserved.</p>
+      <p>Built for real-world workflows.</p>
+    </footer>
   </div>
-
-  <footer>
-    <p>&copy; 2025 Trisora Tech Bay. All rights reserved.</p>
-  </footer>
 </body>
 </html>

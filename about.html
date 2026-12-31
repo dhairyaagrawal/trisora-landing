@@ -1,88 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About | Trisora Tech Bay</title>
-  <meta name="description" content="How Trisora Tech Bay builds adaptive AI products for Indian MSMEs by modeling real workplace behavior and constraints." />
-  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Trisora Tech Bay is run from Gondia, Maharashtra, by Dhairya Agrawal, an engineer who builds technology inside his family’s factory first.">
+  <link rel="canonical" href="https://www.trisorabay.com/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About | Trisora Tech Bay">
+  <meta property="og:description" content="Trisora Tech Bay is run from Gondia, Maharashtra, by Dhairya Agrawal, an engineer who builds technology inside his family’s factory first.">
+  <meta property="og:url" content="https://www.trisorabay.com/about.html">
+  <meta property="og:image" content="https://www.trisorabay.com/assets/cctv-night-hero.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <style>
+    body{margin:0;text-wrap:pretty;font-size:17px}
+    a{color:var(--color-accent-700)} a:hover{color:var(--color-neutral-900)}
+    details>summary{list-style:none;cursor:pointer} details>summary::-webkit-details-marker{display:none}
+    details[open] .faq-plus{transform:rotate(45deg)}
+    html{scroll-behavior:smooth}
+    @media (min-width:900px){.nav-links{order:0 !important;flex-basis:auto !important}}
+    @media (min-width:720px){.mobile-wa{display:none !important}}
+  </style>
 </head>
 <body>
-  <div class="shell">
-    <header class="site-header reveal reveal-1">
-      <a class="brand" href="index.html" aria-label="Trisora Tech Bay Home">
-        <img src="logo.png" alt="Trisora Tech Bay logo" />
-        <div class="brand-lines">
-          <strong class="brand-name">Trisora Tech Bay</strong>
-          <span class="brand-tag">Adaptive AI Infrastructure</span>
-        </div>
+<div style="min-height:100vh;background:var(--color-bg);color:var(--color-text);font-family:var(--font-body);font-size:17px;line-height:1.5;padding-bottom:72px">
+
+  <nav style="position:sticky;top:0;z-index:20;background:var(--color-bg);border-bottom:1px solid var(--color-divider)">
+    <div style="max-width:1200px;margin:0 auto;padding:10px clamp(20px,5vw,72px);display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+      <a href="index.html" aria-label="Trisora Tech Bay home" style="display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;color:var(--color-text)">
+        <span role="img" aria-label="Trisora logo" style="display:block;width:48px;height:52px;background:var(--color-text);-webkit-mask:url(assets/logo.png) center/contain no-repeat;mask:url(assets/logo.png) center/contain no-repeat"></span>
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:18px;line-height:1.05;text-transform:uppercase;letter-spacing:.06em">Trisora<br><span style="font-size:12px;letter-spacing:.14em;color:var(--color-neutral-700)">Tech Bay</span></span>
       </a>
-      <nav class="site-nav" aria-label="Main Navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </header>
+      <div class="nav-links" style="display:flex;gap:20px;flex-wrap:wrap;font-size:15px;order:3;flex-basis:100%">
+        <a href="ai-watchman.html" style="color:var(--color-text);text-decoration:none">AI Watchman</a>
+        <a href="services.html" style="color:var(--color-text);text-decoration:none">Services</a>
+        <a href="about.html" aria-current="page" style="color:var(--color-accent-700);text-decoration:none;font-weight:600">About</a>
+        <a href="contact.html" style="color:var(--color-text);text-decoration:none">Contact</a>
+      </div>
+      <div style="display:inline-flex;border:1px solid var(--color-divider);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600">
+        <button type="button" class="lang" data-lang="en" aria-pressed="true" style="font:inherit;padding:6px 10px;border:0;cursor:pointer;min-height:36px;">EN</button>
+        <button type="button" class="lang" data-lang="hi" aria-pressed="false" style="font:inherit;padding:6px 10px;border:0;border-left:1px solid var(--color-divider);cursor:pointer;min-height:36px;">हिंदी</button>
+      </div>
+      <a href="https://wa.me/919545826292?text=Hello%20Trisora%2C%20I%20run%20a%20manufacturing%20unit%20and%20want%20to%20know%20more." class="btn btn-primary" style="text-decoration:none;min-height:40px;font-size:15px">WhatsApp</a>
+    </div>
+    <div id="hi-note" lang="hi" hidden style="background:var(--color-accent-100);color:var(--color-accent-800);font-size:14px;padding:8px clamp(20px,5vw,72px);border-top:1px solid var(--color-divider)">हमारे बारे में — ट्राइसोरा टेक बे गोंदिया, महाराष्ट्र से चलती है। संस्थापक ने Purdue से इंजीनियरिंग की, Qualcomm में 5G पर काम किया, और जनवरी 2025 में परिवार के कारखाने में लौटे। यह कंपनी कारखाने के अंदर से बनी है।</div>
+  </nav>
 
-    <main>
-      <section class="panel hero-copy page-hero-lite reveal reveal-2" style="margin-bottom: 22px;">
-        <span class="badge">How We Build</span>
-        <h1>We design software around people and operations.</h1>
-        <p class="lede">We capture real workflow patterns and translate them into tools that teams can use from day one.</p>
-      </section>
+  <div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,5vw,72px)">
 
-      <section class="section-head reveal reveal-2">
-        <h2>Method</h2>
-        <p>Our process is built for fast-moving businesses where shutting operations down for training is not realistic.</p>
-      </section>
 
-      <section class="cards" aria-label="Trisora Build Process">
-        <article class="card reveal reveal-2">
-          <p class="step">Step 1</p>
-          <h3>Field Discovery</h3>
-          <p>We interview operators and observe actual workspaces to identify friction that management dashboards usually overlook.</p>
-        </article>
+    <section id="hero" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px clamp(24px,5vw,80px);align-items:center;padding:clamp(40px,6vw,88px) 0 clamp(56px,7vw,96px)">
+      <div>
+        <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">About Trisora</div>
+        <h1 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(40px,5.2vw,72px);line-height:1.02;text-transform:uppercase;letter-spacing:.01em;margin:20px 0 0 -.05em"><span style="display:block">An engineer who</span><span style="display:block">works inside a factory.</span></h1>
+        <p style="font-size:17px;color:var(--color-neutral-800);margin:16px 0 0;max-width:52ch;font-size:clamp(17px,1.3vw,19px);margin-top:24px">Trisora Tech Bay is run from Gondia, Maharashtra, by Dhairya Agrawal. He builds technology for his family's manufacturing and export business first, then offers what works to other plants.</p>
+      </div>
+    </section>
+    <section id="story" style="padding:clamp(56px,7vw,96px) 0">
+      <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:12px">01 · The story</div><hr style="height:1px;border:0;margin:0 0 28px;background:var(--color-divider)">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px clamp(24px,5vw,80px)">
+        <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(30px,3.6vw,46px);line-height:1.04;text-transform:uppercase;margin:0">From 5G chips in San Diego to a shellac plant in Gondia.</h2>
+        <div>
+          <p style="font-size:17px;color:var(--color-neutral-800);margin:16px 0 0;max-width:52ch;margin-top:0">Dhairya studied Electrical and Computer Engineering at Purdue University, then spent about four years at Qualcomm in San Diego working on 5G research and development. His background is embedded systems and edge AI: small computers that see, decide and act on their own, without a data centre.</p>
+          <p style="font-size:17px;color:var(--color-neutral-800);margin:16px 0 0;max-width:52ch">He came back to Gondia to work inside his family's manufacturing and export business. He saw what every owner sees: material leaves at night, books lag, buyers pay late, and every "solution" on the market is software someone has to sit and operate.</p>
+          <p style="font-size:17px;color:var(--color-neutral-800);margin:16px 0 0;max-width:52ch">So he built AI Watchman for his own plant, on the cameras already on the wall. It runs there today. Trisora exists to do the same for other manufacturers: take the problem, deliver the outcome, and use AI to keep the price below hiring.</p>
+        </div>
+      </div>
+    </section>
 
-        <article class="card reveal reveal-3">
-          <p class="step">Step 2</p>
-          <h3>Workflow Blueprint</h3>
-          <p>We map formal and informal task flows, then design interfaces that preserve speed and reduce context switching.</p>
-        </article>
+    <section id="timeline" style="padding:clamp(56px,7vw,96px) 0">
+      <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:12px">02 · Background</div><hr style="height:1px;border:0;margin:0 0 28px;background:var(--color-divider)">
+      <ul style="list-style:none;margin:0;padding:0;border-top:1px solid var(--color-divider);max-width:760px">
+        <li style="display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--color-divider)"><span style="font-family:var(--font-heading);font-weight:600;font-size:20px;color:var(--color-accent-700)">2015–19</span><div><strong style="font-family:var(--font-heading);font-weight:600;font-size:20px;text-transform:uppercase">Purdue University</strong><p style="margin:4px 0 0;font-size:15px;color:var(--color-neutral-800)">B.S. Electrical and Computer Engineering. Embedded systems, signal processing.</p></div></li>
+        <li style="display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--color-divider)"><span style="font-family:var(--font-heading);font-weight:600;font-size:20px;color:var(--color-accent-700)">2019–24</span><div><strong style="font-family:var(--font-heading);font-weight:600;font-size:20px;text-transform:uppercase">Qualcomm, San Diego</strong><p style="margin:4px 0 0;font-size:15px;color:var(--color-neutral-800)">About four years in 5G R&amp;D. Firmware and systems work on chips that ship in hundreds of millions of phones.</p></div></li>
+        <li style="display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--color-divider)"><span style="font-family:var(--font-heading);font-weight:600;font-size:20px;color:var(--color-accent-700)">Jan 2025</span><div><strong style="font-family:var(--font-heading);font-weight:600;font-size:20px;text-transform:uppercase">Back to Gondia</strong><p style="margin:4px 0 0;font-size:15px;color:var(--color-neutral-800)">Joined the family manufacturing and export business. Learned the plant from the gate to the godown.</p></div></li>
+        <li style="display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--color-divider)"><span style="font-family:var(--font-heading);font-weight:600;font-size:20px;color:var(--color-accent-700)">Oct 2025</span><div><strong style="font-family:var(--font-heading);font-weight:600;font-size:20px;text-transform:uppercase">Trisora Tech Bay registered</strong><p style="margin:4px 0 0;font-size:15px;color:var(--color-neutral-800)">Registered in Gondia to build and run operations technology for manufacturers.</p></div></li>
+        <li style="display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--color-divider)"><span style="font-family:var(--font-heading);font-weight:600;font-size:20px;color:var(--color-accent-700)">Apr 2026</span><div><strong style="font-family:var(--font-heading);font-weight:600;font-size:20px;text-transform:uppercase">AI Watchman goes live</strong><p style="margin:4px 0 0;font-size:15px;color:var(--color-neutral-800)">First deployment at a working shellac manufacturing plant in Gondia: over 200 nights running, 36 verified alerts, 2 false alarms. Now onboarding founding manufacturers in Maharashtra.</p></div></li>
+      </ul>
+    </section>
 
-        <article class="card reveal reveal-4">
-          <p class="step">Step 3</p>
-          <h3>Adaptive Rollout</h3>
-          <p>We launch with feedback loops and tune behavior based on real usage signals, not assumptions from static requirement docs.</p>
-        </article>
-      </section>
+    <section id="mission" style="padding:clamp(56px,7vw,96px) 0">
+      <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:12px">03 · What we believe</div><hr style="height:1px;border:0;margin:0 0 28px;background:var(--color-divider)">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px clamp(24px,4vw,56px)">
+        <div><h3 style="font-family:var(--font-heading);font-weight:600;font-size:24px;line-height:1.1;text-transform:uppercase;margin:0">Practical AI, not demos.</h3><p style="margin:8px 0 0;font-size:16px;color:var(--color-neutral-800)">If it does not save money or catch a loss in a real plant, it does not ship. We test everything on our own floor first.</p></div>
+        <div><h3 style="font-family:var(--font-heading);font-weight:600;font-size:24px;line-height:1.1;text-transform:uppercase;margin:0">Outcomes, not software.</h3><p style="margin:8px 0 0;font-size:16px;color:var(--color-neutral-800)">Owners should not need to log in to anything. The result arrives on WhatsApp. We run the system.</p></div>
+        <div><h3 style="font-family:var(--font-heading);font-weight:600;font-size:24px;line-height:1.1;text-transform:uppercase;margin:0">Say it plainly.</h3><p style="margin:8px 0 0;font-size:16px;color:var(--color-neutral-800)">Fixed prices, written scope, and a clear no when we cannot help. Tier-2 India deserves the same engineering quality as San Diego, without the jargon.</p></div>
+      </div>
+    </section>
 
-      <section class="split" aria-label="Company Positioning">
-        <article class="note reveal reveal-2">
-          <h3>Who We Serve</h3>
-          <p>MSMEs, operationally dense teams, and growth-stage businesses that need modern tooling without breaking daily output.</p>
-        </article>
+    <section id="where" style="padding:clamp(56px,7vw,96px) 0">
+      <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:12px">04 · Where we are</div><hr style="height:1px;border:0;margin:0 0 28px;background:var(--color-divider)">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:32px clamp(24px,5vw,80px);align-items:start">
+        <div><h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(30px,3.6vw,46px);line-height:1.04;text-transform:uppercase;margin:0">Gondia, Maharashtra.</h2><p style="font-size:17px;color:var(--color-neutral-800);margin:16px 0 0;max-width:52ch">Palash, Vijay Nagar, Balaghat Road, Gondia 441614. We serve Vidarbha first: rice mills, agro-processing, chemicals, small plants and warehouses within a day's drive. Farther units in Maharashtra by arrangement.</p><p style="margin:12px 0 0;font-size:14px;color:var(--color-neutral-700)">UDYAM-MH-11-0049850</p></div>
+      </div>
+    </section>
 
-        <article class="note reveal reveal-3">
-          <h3>What We Believe</h3>
-          <p>Digital transformation is not just software deployment. It is behavioral design at workplace scale.</p>
-          <ul>
-            <li>Respect the workforce's existing strengths.</li>
-            <li>Design for multilingual, mixed-skill teams.</li>
-            <li>Keep automation practical and explainable.</li>
-          </ul>
-        </article>
-      </section>
+    <section id="cta" class="blueprint" style="background:var(--color-neutral-900);color:var(--color-bg);border:1px solid var(--color-neutral-900);padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px;align-items:center;margin-bottom:8px">
+      <i class="corner tl" style="color:var(--color-neutral-500)"></i><i class="corner tr" style="color:var(--color-neutral-500)"></i><i class="corner bl" style="color:var(--color-neutral-500)"></i><i class="corner br" style="color:var(--color-neutral-500)"></i>
+      <div><h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(32px,4vw,56px);line-height:1.04;text-transform:uppercase;margin:0">Talk to the engineer, not a sales team.</h2><p style="margin:16px 0 0;font-size:17px;color:var(--color-neutral-300);max-width:44ch">Dhairya takes the first call himself. 15 minutes on WhatsApp or phone.</p></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="contact.html" class="btn btn-primary blueprint" style="text-decoration:none;font-size:16px;padding:12px 20px;min-height:44px"><i class="corner tl" style="color:var(--color-neutral-500)"></i><i class="corner tr" style="color:var(--color-neutral-500)"></i><i class="corner bl" style="color:var(--color-neutral-500)"></i><i class="corner br" style="color:var(--color-neutral-500)"></i>Book a free operations assessment</a><a href="https://wa.me/919545826292?text=Hello%20Trisora%2C%20I%20run%20a%20manufacturing%20unit%20and%20want%20to%20know%20more." class="btn" style="text-decoration:none;font-size:16px;padding:12px 20px;min-height:44px;color:var(--color-bg);border-color:var(--color-neutral-500)">Chat on WhatsApp</a></div>
+    </section>
 
-      <section class="ribbon reveal reveal-3">
-        <p><b>From India outward:</b> build globally competitive systems grounded in local execution realities.</p>
-        <span>Trisora Tech Bay</span>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>&copy; 2026 Trisora Tech Bay. All rights reserved.</p>
-      <p><a href="contact.html">Talk to our team</a></p>
+    <footer style="padding:clamp(40px,5vw,64px) 0 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px;font-size:15px;color:var(--color-neutral-800)">
+      <div>
+        <span role="img" aria-label="Trisora logo" style="display:block;width:88px;height:96px;background:var(--color-text);-webkit-mask:url(assets/logo.png) center/contain no-repeat;mask:url(assets/logo.png) center/contain no-repeat"></span>
+        <p style="margin:12px 0 0;max-width:30ch">Trisora Tech Bay. An AI-native technology and services partner for Indian manufacturers.</p>
+      </div>
+      <div>
+        <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:8px">Address</div>
+        <p style="margin:0">Palash, Vijay Nagar,<br>Balaghat Road,<br>Gondia 441614, Maharashtra</p>
+        <p style="margin:8px 0 0;color:var(--color-neutral-700)">UDYAM-MH-11-0049850</p>
+      </div>
+      <div>
+        <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:8px">Contact</div>
+        <p style="margin:0;display:grid;gap:4px"><a href="tel:+919545826292" style="color:var(--color-text);text-decoration:none">+91 95458 26292</a><a href="https://wa.me/919545826292?text=Hello%20Trisora%2C%20I%20run%20a%20manufacturing%20unit%20and%20want%20to%20know%20more." style="color:var(--color-text);text-decoration:none">WhatsApp: +91 95458 26292</a><a href="mailto:trisorabay@gmail.com" style="color:var(--color-text);text-decoration:none">trisorabay@gmail.com</a></p>
+      </div>
+      <div>
+        <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700);margin-bottom:8px">Pages</div>
+        <p style="margin:0;display:grid;gap:4px"><a href="ai-watchman.html" style="color:var(--color-text);text-decoration:none">AI Watchman</a><a href="services.html" style="color:var(--color-text);text-decoration:none">Services</a><a href="about.html" style="color:var(--color-text);text-decoration:none">About</a><a href="contact.html" style="color:var(--color-text);text-decoration:none">Contact</a></p>
+      </div>
+      <div style="grid-column:1/-1;border-top:1px solid var(--color-divider);padding-top:16px;font-size:13px;color:var(--color-neutral-700)">© 2026 Trisora Tech Bay, Gondia. Only for manufacturers.</div>
     </footer>
   </div>
+
+  <a class="mobile-wa" href="https://wa.me/919545826292?text=Hello%20Trisora%2C%20I%20run%20a%20manufacturing%20unit%20and%20want%20to%20know%20more." style="position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-weight:600;font-size:18px;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;border-top:1px solid var(--color-accent-600)">Chat on WhatsApp · +91 95458 26292</a>
+</div>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
